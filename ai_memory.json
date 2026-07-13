@@ -1,0 +1,30 @@
+{
+  "patterns": {
+    "['rock', 'paper', 'paper']": [
+      "rock"
+    ],
+    "['paper', 'paper', 'rock']": [
+      "paper"
+    ],
+    "['paper', 'rock', 'paper']": [
+      "rock",
+      "scissors"
+    ],
+    "['rock', 'paper', 'rock']": [
+      "paper"
+    ],
+    "['rock', 'paper', 'scissors']": [
+      "paper"
+    ],
+    "['paper', 'scissors', 'paper']": [
+      "rock"
+    ],
+    "['scissors', 'paper', 'rock']": [
+      "paper"
+    ]
+  },
+  "wins": 3,
+  "losses": 4,
+  "ties": 4,
+  "total_games": 11
+}
